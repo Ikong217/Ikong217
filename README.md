@@ -1,94 +1,88 @@
-# Hi, I'm Jericho 👋
+<h1 align="center">Hi 👋, I'm Jericho Umayam</h1>
 
-Backend Developer passionate about building scalable and maintainable software solutions.
-
-I enjoy designing backend architectures, developing REST APIs, and creating reusable software components using Laravel and PHP. I also have experience integrating backend services with Unity applications.
+<h3 align="center">
+Backend-Focused Developer | Aspiring Junior Software Engineer
+</h3>
 
 ---
 
-## 🚀 Tech Stack
+## 👨‍💻 About Me
 
-### Languages
+I'm a backend-focused developer from the Philippines with a strong interest in software engineering, backend architecture, and building maintainable systems.
+
+I enjoy exploring how frameworks work internally and often build reusable components to better understand software design. Rather than focusing only on making software work, I like designing solutions that are modular, extensible, and easy to maintain.
+
+I'm currently seeking an opportunity as a **Junior Software Engineer**, where I can continue learning while contributing to real-world software projects.
+
+---
+
+## 🛠️ Technologies
+
+### Backend
+
+- PHP
+- Laravel
+- MySQL
+- REST API
+
+### Programming
+
 - PHP
 - C#
-- Dart
 - Java
 - JavaScript
-- SQL
+- Dart
 
-### Frameworks & Technologies
-- Laravel
-- Flutter
-- Unity
-- REST API
-- MySQL
+### Tools
+
 - Git
 - GitHub
+- Unity
+- Flutter (Learning)
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
 ### 🎮 Bayani Chronicles
-A client-server educational RPG based on *Noli Me Tangere* and *El Filibusterismo*.
 
-**Backend**
-- Laravel REST API
-- Authentication
-- Role Management
-- Quiz System
-- Ranking System
-- Game Progress
-- Secure API Architecture
+A client-server educational RPG built using **Laravel REST API** and **Unity**, featuring authentication, quizzes, rankings, and classroom management.
 
-**Client**
-- Unity (C#)
-- API Integration
-- Dialogue System
-- Educational Activities
-- Object-Oriented Design
+### 🤖 Rule-Based Chatbot
 
----
+A modular chatbot framework demonstrating response routing, intent matching, pattern matching, and conversation context management.
 
 ### 📦 SKU Generator
 
-A configurable Laravel package for generating unique SKUs with a fluent API.
-
-Features include:
-
-- Fluent Builder Pattern
-- Collision Strategies
-- Database Uniqueness
-- Custom Formatting
-- Prefixes & Suffixes
-- Slug Generation
-
----
+A configurable Laravel package for generating customizable SKU formats with reusable architecture.
 
 ### 🌐 Portfolio Hub
 
-A multi-user portfolio platform built with Laravel.
-
-Users can:
-
-- Register
-- Manage their own portfolio
-- View other users' portfolios
-- Customize profile information
+A multi-user portfolio platform built with Laravel featuring authentication, middleware, and profile management.
 
 ---
 
-## 📚 Currently Learning
+## 💡 Interests
 
+- Backend Development
 - Software Engineering
-- Package Development
-- Flutter Framework Design
-- System Architecture
+- System Design
+- API Development
+- Object-Oriented Programming
+- Framework Architecture
 - Clean Code
 
 ---
 
-## 📫 Contact
+## 🌱 Currently Learning
 
-- Email: jerichoumayam473@gmail.com
-- LinkedIn: https://ph.linkedin.com/in/umayam-jericho-d-570b69386
+- Software Architecture
+- Design Patterns
+- Flutter
+- Cybersecurity Fundamentals
+
+---
+
+## 📫 Connect with Me
+
+- GitHub: https://github.com/ikong217
