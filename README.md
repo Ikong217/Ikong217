@@ -91,4 +91,4 @@ Users can:
 ## 📫 Contact
 
 - Email: jerichoumayam473@gmail.com
-- LinkedIn: ph.linkedin.com/in/umayam-jericho-d-570b69386
+- LinkedIn: https://ph.linkedin.com/in/umayam-jericho-d-570b69386
