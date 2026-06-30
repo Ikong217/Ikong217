@@ -1,31 +1,37 @@
 <h1 align="center">Hi 👋, I'm Jericho Umayam</h1>
 
 <h3 align="center">
-Backend-Focused Developer | Aspiring Junior Software Engineer
+Aspiring Junior Software Engineer
 </h3>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a backend-focused developer from the Philippines with a strong interest in software engineering, backend architecture, and building maintainable systems.
+I'm a recent BSIT graduate from the Philippines aspiring to become a **Junior Software Engineer**.
 
-I enjoy exploring how frameworks work internally and often build reusable components to better understand software design. Rather than focusing only on making software work, I like designing solutions that are modular, extensible, and easy to maintain.
+I enjoy solving problems through software. Rather than only focusing on making applications work, I'm interested in understanding **why systems are designed the way they are** and how they can be made more maintainable, reusable, and scalable.
 
-I'm currently seeking an opportunity as a **Junior Software Engineer**, where I can continue learning while contributing to real-world software projects.
+Most of my projects explore backend development, software architecture, object-oriented programming, and REST APIs, where I enjoy turning ideas into modular and extensible solutions.
 
 ---
 
-## 🛠️ Technologies
+## 🚀 What I'm Interested In
 
-### Backend
+- 🧩 Problem Solving
+- 🏗️ Software Engineering
+- 🏛️ Software Architecture
+- ⚙️ Backend Development
+- 🔄 Object-Oriented Programming
+- 🌐 REST APIs
+- 📦 Reusable Software Components
+- 📚 Continuous Learning
 
-- PHP
-- Laravel
-- MySQL
-- REST API
+---
 
-### Programming
+## 🛠️ Tech Stack
+
+**Languages**
 
 - PHP
 - C#
@@ -33,56 +39,37 @@ I'm currently seeking an opportunity as a **Junior Software Engineer**, where I 
 - JavaScript
 - Dart
 
-### Tools
+**Frameworks & Tools**
 
+- Laravel
+- Flutter (Learning)
+- Unity
 - Git
 - GitHub
-- Unity
-- Flutter (Learning)
+- MySQL
 
 ---
 
-## 🚀 Featured Projects
+## ⭐ Featured Projects
 
-### 🎮 Bayani Chronicles
+🎮 **Bayani Chronicles**
+> Client-server educational RPG using Laravel REST API and Unity.
 
-A client-server educational RPG built using **Laravel REST API** and **Unity**, featuring authentication, quizzes, rankings, and classroom management.
+🤖 **Rule-Based Chatbot**
+> Modular chatbot framework featuring intent matching, pattern matching, context management, and automatic response discovery.
 
-### 🤖 Rule-Based Chatbot
+📦 **SKU Generator**
+> Configurable Laravel package for generating customizable SKU formats.
 
-A modular chatbot framework demonstrating response routing, intent matching, pattern matching, and conversation context management.
-
-### 📦 SKU Generator
-
-A configurable Laravel package for generating customizable SKU formats with reusable architecture.
-
-### 🌐 Portfolio Hub
-
-A multi-user portfolio platform built with Laravel featuring authentication, middleware, and profile management.
+🌐 **Portfolio Hub**
+> Multi-user portfolio management platform built with Laravel.
 
 ---
 
-## 💡 Interests
+## 🎯 Current Goal
 
-- Backend Development
-- Software Engineering
-- System Design
-- API Development
-- Object-Oriented Programming
-- Framework Architecture
-- Clean Code
+I'm currently seeking an opportunity as a **Junior Software Engineer** where I can continue improving my problem-solving skills, learn from experienced engineers, and contribute to building reliable software.
 
 ---
 
-## 🌱 Currently Learning
-
-- Software Architecture
-- Design Patterns
-- Flutter
-- Cybersecurity Fundamentals
-
----
-
-## 📫 Connect with Me
-
-- GitHub: https://github.com/ikong217
+> *"I enjoy understanding why software is designed a certain way, then applying those ideas to build reusable and maintainable systems."*
