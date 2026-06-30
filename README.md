@@ -90,5 +90,5 @@ Users can:
 
 ## 📫 Contact
 
-- Email: your@email.com
-- LinkedIn: *(optional)*
+- Email: jerichoumayam473@gmail.com
+- LinkedIn: ph.linkedin.com/in/umayam-jericho-d-570b69386
