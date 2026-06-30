@@ -1,16 +1,94 @@
-## Hi there 👋
+# Hi, I'm Jericho 👋
 
-<!--
-**Ikong217/Ikong217** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer passionate about building scalable and maintainable software solutions.
 
-Here are some ideas to get you started:
+I enjoy designing backend architectures, developing REST APIs, and creating reusable software components using Laravel and PHP. I also have experience integrating backend services with Unity applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+### Languages
+- PHP
+- C#
+- Dart
+- Java
+- JavaScript
+- SQL
+
+### Frameworks & Technologies
+- Laravel
+- Flutter
+- Unity
+- REST API
+- MySQL
+- Git
+- GitHub
+
+---
+
+## 📌 Featured Projects
+
+### 🎮 Bayani Chronicles
+A client-server educational RPG based on *Noli Me Tangere* and *El Filibusterismo*.
+
+**Backend**
+- Laravel REST API
+- Authentication
+- Role Management
+- Quiz System
+- Ranking System
+- Game Progress
+- Secure API Architecture
+
+**Client**
+- Unity (C#)
+- API Integration
+- Dialogue System
+- Educational Activities
+- Object-Oriented Design
+
+---
+
+### 📦 SKU Generator
+
+A configurable Laravel package for generating unique SKUs with a fluent API.
+
+Features include:
+
+- Fluent Builder Pattern
+- Collision Strategies
+- Database Uniqueness
+- Custom Formatting
+- Prefixes & Suffixes
+- Slug Generation
+
+---
+
+### 🌐 Portfolio Hub
+
+A multi-user portfolio platform built with Laravel.
+
+Users can:
+
+- Register
+- Manage their own portfolio
+- View other users' portfolios
+- Customize profile information
+
+---
+
+## 📚 Currently Learning
+
+- Software Engineering
+- Package Development
+- Flutter Framework Design
+- System Architecture
+- Clean Code
+
+---
+
+## 📫 Contact
+
+- Email: your@email.com
+- LinkedIn: *(optional)*
