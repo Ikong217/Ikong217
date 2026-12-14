@@ -1,75 +1,50 @@
-<h1 align="center">Hi 👋, I'm Jericho Umayam</h1>
+## Profile snapshot
 
-<h3 align="center">
-Aspiring Junior Software Engineer
-</h3>
+<div align="center">
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=ikong217&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191024858%3Fu%3D548f182c6df716c4f4afcebaea36fdf44f45647a%26v%3D4" alt="ikong217 hero visual" />
+</p>
 
-## 👨‍💻 About Me
+<p><b>Backend or systems engineer</b></p>
 
-I'm a recent BSIT graduate from the Philippines aspiring to become a **Junior Software Engineer**.
+</div>
 
-I enjoy solving problems through software. Rather than only focusing on making applications work, I'm interested in understanding **why systems are designed the way they are** and how they can be made more maintainable, reusable, and scalable.
+## About
 
-Most of my projects explore backend development, software architecture, object-oriented programming, and REST APIs, where I enjoy turning ideas into modular and extensible solutions.
+> Aspiring Junior Software Engineer
 
----
+Problem Solver • Software Architecture • Laravel • REST APIs • Building Maintainable Systems
 
-## 🚀 What I'm Interested In
+- 📍 Based in **Philippines**
+- 👥 **1** followers · **1** following
 
-- 🧩 Problem Solving
-- 🏗️ Software Engineering
-- 🏛️ Software Architecture
-- ⚙️ Backend Development
-- 🔄 Object-Oriented Programming
-- 🌐 REST APIs
-- 📦 Reusable Software Components
-- 📚 Continuous Learning
+_Small, useful work over vague claims._
 
----
+## Core toolkit
 
-## 🛠️ Tech Stack
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=ikong217&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191024858%3Fu%3D548f182c6df716c4f4afcebaea36fdf44f45647a%26v%3D4" alt="ikong217 stack visual" />
+</p>
 
-**Languages**
+## Selected work
 
-- PHP
-- C#
-- Java
-- JavaScript
-- Dart
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=ikong217&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191024858%3Fu%3D548f182c6df716c4f4afcebaea36fdf44f45647a%26v%3D4" alt="ikong217 projects visual" />
+</p>
 
-**Frameworks & Tools**
+## Let’s connect
 
-- Laravel
-- Flutter (Learning)
-- Unity
-- Git
-- GitHub
-- MySQL
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=ikong217&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191024858%3Fu%3D548f182c6df716c4f4afcebaea36fdf44f45647a%26v%3D4" alt="ikong217 social visual" />
+</p>
 
----
+<a href="https://github.com/ikong217">GitHub</a>
 
-## ⭐ Featured Projects
+## Activity
 
-🎮 **Bayani Chronicles**
-> Client-server educational RPG using Laravel REST API and Unity.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ikong217&theme=satan" alt="ikong217 contribution activity" />
+</p>
 
-🤖 **Rule-Based Chatbot**
-> Modular chatbot framework featuring intent matching, pattern matching, context management, and automatic response discovery.
-
-📦 **SKU Generator**
-> Configurable Laravel package for generating customizable SKU formats.
-
-🌐 **Portfolio Hub**
-> Multi-user portfolio management platform built with Laravel.
-
----
-
-## 🎯 Current Goal
-
-I'm currently seeking an opportunity as a **Junior Software Engineer** where I can continue improving my problem-solving skills, learn from experienced engineers, and contribute to building reliable software.
-
----
-
-> *"I enjoy understanding why software is designed a certain way, then applying those ideas to build reusable and maintainable systems."*
+<p align="center"><sub>Jericho Umayam · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-danv">Recruiter-ready</a> template by <a href="https://www.gitskins.com/creators/itzz-shantanu">@itzz-shantanu</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
